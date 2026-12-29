@@ -1,6 +1,7 @@
 // Languages of index.html. English is the page itself: every element with data-t="key" is replaced, data-alt="key" is the text of a picture.
 // All languages load with the page, so the switch also works in step 2, when the phone has no internet.
 // [[x]] = golden name, [[pw]] = the password that the button copies. Names of buttons on the owl's page stay English, because that page is English.
+// auto = the note under the list for a language that no person has checked, [English] in it is a button. Only en and ru go without it.
 // A new language: add it to T, with all keys.
 const T = {
 ru: { name: 'Русский', short: 'RU', step: 'Шаг ',
@@ -23,6 +24,7 @@ ru: { name: 'Русский', short: 'RU', step: 'Шаг ',
  f1: 'filin: бесплатный проект, автор Kre0L.', f2: 'Картинки филина и деталей сделаны с помощью ИИ по 3D-модели. Задняя панель взята прямо из модели. На картинках телефона показана страница филина.', gh: 'Всё лежит на GitHub (на английском)',
  aHero: 'Тёмный светильник-филин на стене с крыльями из золотого света', aBack: 'Спина филина. Большой QR-код посередине подписан Start here', aNets: 'Страница филина со списком сетей Wi-Fi', aOk: 'Филин с золотыми крыльями', aRed: 'Филин с красными глазами', aPass: 'Страница филина просит пароль Wi-Fi', aApp: 'Страница филина с яркостью и сценами' },
 es: { name: 'Español', short: 'ES', step: 'Paso ',
+ auto: 'Traducción automática, sin revisar. Si algo parece incorrecto, cambia a [English].',
  title: 'Conecta tu búho', h1: 'Conecta tu búho', lead: 'Cuatro pasos, unos 3 minutos, sin aplicación. Solo se hace una vez.',
  note: '<b>Deja esta página abierta.</b> En el paso 2 tu teléfono se queda un momento sin internet. Esta página se puede seguir leyendo.',
  s1h: 'Enchufa el búho', s1p: 'No lo cuelgues todavía. Necesitas el código grande de su espalda.',
@@ -42,6 +44,7 @@ es: { name: 'Español', short: 'ES', step: 'Paso ',
  f1: 'filin es un proyecto gratuito de Kre0L.', f2: 'Las imágenes del búho y de las piezas se hicieron con IA a partir del modelo 3D. La tapa trasera sale directamente del modelo. Las imágenes del teléfono muestran la página del búho.', gh: 'Todo está en GitHub (en inglés)',
  aHero: 'Lámpara oscura de búho en la pared con alas de luz dorada', aBack: 'Espalda del búho. El código grande del centro lleva el texto Start here', aNets: 'La página del búho muestra una lista de redes Wi-Fi', aOk: 'Búho con alas doradas', aRed: 'Búho con ojos rojos', aPass: 'La página del búho pide la contraseña del Wi-Fi', aApp: 'La página del búho con el brillo y las escenas' },
 zh: { name: '中文', short: '中文', step: '步骤 ', html: 'zh-Hans',
+ auto: '本页为自动翻译，未经人工校对。如果内容有误或看不懂，请切换到 [English]。',
  title: '连接你的猫头鹰', h1: '连接你的猫头鹰', lead: '四个步骤，大约 3 分钟，不用装应用。只需要做一次。',
  note: '<b>请不要关闭这个页面。</b>在第 2 步，手机会短时间没有网络，但这个页面仍然可以看。',
  s1h: '给猫头鹰接通电源', s1p: '先不要挂到墙上，你需要用到它背面的大二维码。',
@@ -61,6 +64,7 @@ zh: { name: '中文', short: '中文', step: '步骤 ', html: 'zh-Hans',
  f1: 'filin 是 Kre0L 的免费项目。', f2: '猫头鹰和零件的图片由 AI 根据 3D 模型制作。背板图片直接来自模型。手机图片显示的是猫头鹰的页面。', gh: '所有内容都在 GitHub 上（英文）',
  aHero: '墙上的深色猫头鹰灯，带有金色光之翼', aBack: '猫头鹰的背面，中间的大二维码标有 Start here', aNets: '猫头鹰的页面显示 Wi-Fi 列表', aOk: '带金色翅膀的猫头鹰', aRed: '眼睛变红的猫头鹰', aPass: '猫头鹰的页面要求输入 Wi-Fi 密码', aApp: '猫头鹰的页面，有亮度和场景' },
 ja: { name: '日本語', short: '日本語', step: 'ステップ ',
+ auto: 'このページは自動翻訳で、人による確認はしていません。おかしいところがあれば [English] に切り替えてください。',
  title: 'フクロウをつなぐ', h1: 'フクロウをつなぐ', lead: '4つのステップ、約3分、アプリは不要です。作業は一度だけです。',
  note: '<b>このページを開いたままにしてください。</b>ステップ2で、スマホは少しの間インターネットにつながらなくなります。このページはそのまま読めます。',
  s1h: 'フクロウをUSBにつなぐ', s1p: 'まだ壁に掛けないでください。背中の大きなQRコードを使います。',
@@ -80,6 +84,7 @@ ja: { name: '日本語', short: '日本語', step: 'ステップ ',
  f1: 'filin は Kre0L による無料のプロジェクトです。', f2: 'フクロウと部品の画像は、3DモデルをもとにAIで作りました。背面パネルの画像はモデルそのものです。スマホの画像はフクロウのページです。', gh: 'すべてGitHubにあります（英語）',
  aHero: '壁に掛かった暗い色のフクロウのランプ。金色の光の翼が広がっている', aBack: 'フクロウの背中。中央の大きなQRコードに Start here と書いてある', aNets: 'フクロウのページにWi-Fiの一覧が表示されている', aOk: '金色の翼のフクロウ', aRed: '目が赤いフクロウ', aPass: 'フクロウのページがWi-Fiのパスワードを求めている', aApp: 'フクロウのページ。明るさとシーンがある' },
 ko: { name: '한국어', short: '한국어', step: '단계 ',
+ auto: '자동 번역이며 사람이 검토하지 않았습니다. 이상한 부분이 있으면 [English]로 바꾸세요.',
  title: '부엉이 연결하기', h1: '부엉이 연결하기', lead: '네 단계, 약 3분, 앱은 필요 없습니다. 한 번만 하면 됩니다.',
  note: '<b>이 페이지를 닫지 마세요.</b> 2단계에서 휴대폰이 잠시 인터넷에 연결되지 않습니다. 이 페이지는 계속 볼 수 있습니다.',
  s1h: '부엉이를 USB에 연결하세요', s1p: '아직 벽에 걸지 마세요. 뒷면의 큰 QR 코드가 필요합니다.',
@@ -99,6 +104,7 @@ ko: { name: '한국어', short: '한국어', step: '단계 ',
  f1: 'filin은 Kre0L의 무료 프로젝트입니다.', f2: '부엉이와 부품 그림은 3D 모델을 바탕으로 AI로 만들었습니다. 뒤판 그림은 모델에서 바로 가져왔습니다. 휴대폰 그림은 부엉이 페이지입니다.', gh: '모든 것이 GitHub에 있습니다 (영어)',
  aHero: '벽에 걸린 어두운 부엉이 램프와 금빛 날개', aBack: '부엉이 뒷면. 가운데 큰 QR 코드에 Start here라고 적혀 있다', aNets: '부엉이 페이지에 Wi-Fi 목록이 보인다', aOk: '금빛 날개의 부엉이', aRed: '눈이 빨간 부엉이', aPass: '부엉이 페이지가 Wi-Fi 비밀번호를 묻는다', aApp: '부엉이 페이지. 밝기와 장면이 있다' },
 de: { name: 'Deutsch', short: 'DE', step: 'Schritt ',
+ auto: 'Automatisch übersetzt, nicht geprüft. Wenn etwas nicht stimmt, wechsle zu [English].',
  title: 'Verbinde deine Eule', h1: 'Verbinde deine Eule', lead: 'Vier Schritte, etwa 3 Minuten, keine App. Du machst das nur einmal.',
  note: '<b>Lass diese Seite offen.</b> In Schritt 2 hat dein Handy kurz kein Internet. Diese Seite bleibt lesbar.',
  s1h: 'Steck die Eule ein', s1p: 'Häng sie noch nicht auf. Du brauchst den großen Code auf ihrer Rückseite.',
@@ -118,6 +124,7 @@ de: { name: 'Deutsch', short: 'DE', step: 'Schritt ',
  f1: 'filin ist ein kostenloses Projekt von Kre0L.', f2: 'Die Bilder der Eule und der Teile wurden mit KI aus dem 3D-Modell gemacht. Die Rückwand kommt direkt aus dem Modell. Die Handybilder zeigen die Seite der Eule.', gh: 'Alles ist auf GitHub (auf Englisch)',
  aHero: 'Dunkle Eulenlampe an der Wand mit Flügeln aus goldenem Licht', aBack: 'Rückseite der Eule. Am großen Code in der Mitte steht Start here', aNets: 'Die Seite der Eule zeigt eine Liste von WLANs', aOk: 'Eule mit goldenen Flügeln', aRed: 'Eule mit roten Augen', aPass: 'Die Seite der Eule fragt nach dem WLAN-Passwort', aApp: 'Die Seite der Eule mit Helligkeit und Szenen' },
 fr: { name: 'Français', short: 'FR', step: 'Étape ',
+ auto: 'Traduction automatique, non relue. Si quelque chose semble faux, passez en [English].',
  title: 'Connectez votre hibou', h1: 'Connectez votre hibou', lead: 'Quatre étapes, environ 3 minutes, sans application. À faire une seule fois.',
  note: '<b>Laissez cette page ouverte.</b> À l’étape 2, votre téléphone n’aura pas internet pendant un moment. Cette page reste lisible.',
  s1h: 'Branchez le hibou', s1p: 'Ne l’accrochez pas encore. Vous avez besoin du grand code dans son dos.',
@@ -137,6 +144,7 @@ fr: { name: 'Français', short: 'FR', step: 'Étape ',
  f1: 'filin est un projet gratuit de Kre0L.', f2: 'Les images du hibou et des pièces ont été faites avec une IA à partir du modèle 3D. Le panneau arrière vient directement du modèle. Les images du téléphone montrent la page du hibou.', gh: 'Tout est sur GitHub (en anglais)',
  aHero: 'Lampe hibou sombre au mur, avec des ailes de lumière dorée', aBack: 'Dos du hibou. Le grand code au milieu porte le texte Start here', aNets: 'La page du hibou affiche une liste de réseaux Wi-Fi', aOk: 'Hibou aux ailes dorées', aRed: 'Hibou aux yeux rouges', aPass: 'La page du hibou demande le mot de passe Wi-Fi', aApp: 'La page du hibou avec la luminosité et les scènes' },
 pt: { name: 'Português', short: 'PT', step: 'Passo ', html: 'pt-BR',
+ auto: 'Tradução automática, não revisada. Se algo parecer errado, mude para [English].',
  title: 'Conecte sua coruja', h1: 'Conecte sua coruja', lead: 'Quatro passos, cerca de 3 minutos, sem aplicativo. Você só faz isso uma vez.',
  note: '<b>Deixe esta página aberta.</b> No passo 2, seu celular fica sem internet por um momento. Esta página continua legível.',
  s1h: 'Ligue a coruja ao USB', s1p: 'Não pendure ainda. Você precisa do código grande nas costas dela.',
@@ -162,16 +170,18 @@ pt: { name: 'Português', short: 'PT', step: 'Passo ', html: 'pt-BR',
   all('[data-t]').forEach(e => en[e.dataset.t] = e.innerHTML); all('[data-alt]').forEach(e => en[e.dataset.alt] = e.alt);
   const L = { en, ...T }, bar = document.createElement('label'), pick = document.createElement('select'); bar.className = 'lang'; pick.setAttribute('aria-label', 'Language');
   bar.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M3 12h18M12 3c3 2.6 4 5.6 4 9s-1 6.4-4 9c-3-2.6-4-5.6-4-9s1-6.4 4-9"/></svg>'; bar.append(pick);
+  const auto = document.createElement('p'), back = document.createElement('button'); auto.className = 'auto'; back.type = 'button'; back.lang = 'en'; back.textContent = 'English';
+  back.onclick = () => { show('en', 1); pick.focus() };
   function show(k, keep) {
     const t = L[k]; document.documentElement.lang = t.html || k; document.title = t.title; window.words = t;
     all('[data-t]').forEach(e => { e.innerHTML = gold(t[e.dataset.t]) }); all('[data-alt]').forEach(e => { e.alt = t[e.dataset.alt] });
     document.documentElement.style.setProperty('--step', JSON.stringify(t.step)); all('.only-other').forEach(e => { e.hidden = k === 'en' }); all('a.next').forEach(e => { e.href = t.guide });
-    pick.value = k;
+    pick.value = k; auto.hidden = !t.auto; if (t.auto) { const [a, b] = t.auto.split('[English]'); auto.replaceChildren(a, back, b) }
     if (keep) try { localStorage.setItem('lang', k) } catch (e) {}
   }
   for (const k in L) { const o = new Option(L[k].name, k); o.lang = L[k].html || k; pick.append(o) }
   pick.onchange = () => show(pick.value, 1);
-  document.querySelector('.hero').prepend(bar);
+  document.querySelector('.hero').prepend(bar, auto);
   let k = new URLSearchParams(location.search).get('lang'); try { k = L[k] ? k : localStorage.getItem('lang') } catch (e) {}
   if (!L[k]) k = (navigator.languages || [navigator.language || 'en']).map(l => l.slice(0, 2).toLowerCase()).find(l => L[l]) || 'en';      // the first language of the phone that is here
   show(k);
