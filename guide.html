@@ -26,6 +26,8 @@
 <p>You need a 3D printer with a bed of 256 x 256 mm, a soldering iron, and an evening or two.</p>
 <h2 id="parts">Parts</h2>
 <p><strong>One owl costs about $15 in parts, or $28 with the USB adapter.</strong></p>
+<p><img alt="The board, ESP32-C3 Super Mini" src="img/board.jpg" /></p>
+<p><strong>This is part 1, the board. It must be an ESP32-C3 Super Mini.</strong> It has 8 holes on each side. The ESP32-C6 Super Mini looks almost the same, but usually has 10. It does not work here: another chip, and too long for its seat.</p>
 <p><strong>To buy</strong> (prices in US dollars, found in online shops on 28 December 2026, without tax and shipping)</p>
 <table class="num parts">
 <thead>
@@ -249,7 +251,9 @@
 <p><strong>The body:</strong> watch the first layer, it stands on a narrow rim. Afterward pull the supports out through the open back with long pliers. Wear eye protection, and be careful with the thin edges of the openings.</p>
 <h2 id="wires">Wires</h2>
 <p><a class="zoom" href="img/wiring.png" target="_blank" rel="noopener"><img alt="Wiring diagram" src="img/wiring.png" /><span>Tap to open it large</span></a></p>
-<p>The drawing shows which pins to use, not where they sit on the board.</p>
+<p>The drawing shows which wire goes to which pin. Here you see where the pins sit on the board:</p>
+<p><a class="zoom" href="img/board_pins.png" target="_blank" rel="noopener"><img alt="Pins of the ESP32-C3 Super Mini, seen from the side with the buttons" src="img/board_pins.png" /><span>Tap to open it large</span></a></p>
+<p>You look at the side with the buttons, the USB socket is at the top. The red block at the other end is the antenna. <strong>Always follow the letters printed on your own board.</strong> Many pinout pictures from shops show the back of the board: there left and right are swapped.</p>
 <ul>
 <li>The two strips of one seat work together: join their DIN, their 5V and their G.</li>
 <li>One seat goes to pin <strong>6</strong>, the other to pin <strong>7</strong>. If you swap them, you can correct it later on the page.</li>
