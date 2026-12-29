@@ -13,7 +13,7 @@
 <body>
 <!-- Made by tools/release/make_site.py from docs/USER_GUIDE.md: do not edit here. -->
 <header class="hero light"><nav class="lang" aria-label="Language"><a href="guide.html" lang="en" hreflang="en" aria-current="page">EN</a><a href="guide_ru.html" lang="ru" hreflang="ru">RU</a></nav><img src="img/parts.jpg" alt="The printed parts of the owl and the small computer board" width="1600" height="900"><div class="w"><h1>Build your own owl</h1><p>Print it, solder a few wires, plug it in.</p><a class="built" href="index.html">Already built? Connect your owl</a></div></header>
-<div class="w doc"><nav aria-label="Contents"><a href="#safety-first">Safety</a><a href="#parts">Parts</a><a href="#print">Print</a><a href="#wires">Wires</a><a href="#put-the-software-on-the-board">Software</a><a href="#test-all-lights">Test lights</a><a href="#put-it-together">Put it together</a></nav>
+<div class="w doc"><nav aria-label="Contents"><a href="#safety-first">Safety</a><a href="#parts">Parts</a><a href="#print">Print</a><a href="#wires">Wires</a><a href="#put-the-software-on-the-board">Software</a><a href="#test-all-lights">Test lights</a><a href="#put-it-together">Put it together</a><a href="#wi-fi-or-start-problems">Problems</a></nav>
 <article>
 <h2 id="safety-first">Safety first</h2>
 <ul>
@@ -84,7 +84,7 @@
 <tr>
 <td data-l="No.">6</td>
 <td data-l="Part">Flat cable, 10 wires, 28 AWG, 1.27 mm spacing</td>
-<td data-l="Amount">10 cm, buy 15</td>
+<td data-l="Amount">12 cm, buy 15</td>
 <td data-l="What it is for">From the board to the plug</td>
 <td data-l="Cost in one owl">$0.40</td>
 <td data-l="Pack used for the price">3 m for $7.98</td>
@@ -140,7 +140,7 @@
 </tbody>
 </table>
 <p>If you have nothing at home and buy every pack, you pay about $130 once. Many parts are then left over, so share them with a friend or look for single pieces. Prices change, and * is an estimate.</p>
-<p>You also need two wall screws, solder, and a multimeter.</p>
+<p>You also need two wall screws, solder, some heat shrink tube, and a multimeter.</p>
 <p><strong>To print</strong></p>
 <table>
 <thead>
@@ -251,19 +251,20 @@
 <p><strong>The body:</strong> watch the first layer, it stands on a narrow rim. Afterward pull the supports out through the open back with long pliers. Wear eye protection, and be careful with the thin edges of the openings.</p>
 <h2 id="wires">Wires</h2>
 <p><a class="zoom" href="img/wiring.png" target="_blank" rel="noopener"><img alt="Wiring diagram" src="img/wiring.png" /><span>Tap to open it large</span></a></p>
-<p>The drawing shows which wire goes to which pin. Here you see where the pins sit on the board:</p>
+<p>The small numbers are the ten contacts of the plug. The same number below the line is the same contact on the side of the body. Here you see where the pins sit on the board:</p>
 <p><a class="zoom" href="img/board_pins.png" target="_blank" rel="noopener"><img alt="Pins of the ESP32-C3 Super Mini, seen from the side with the buttons" src="img/board_pins.png" /><span>Tap to open it large</span></a></p>
-<p>You look at the side with the buttons, the USB socket is at the top. The red block at the other end is the antenna. <strong>Always follow the letters printed on your own board.</strong> Many pinout pictures from shops show the back of the board: there left and right are swapped.</p>
+<p>You look at the side with the buttons, the USB socket is at the top. The red block at the other end is the antenna. Use a board without soldered pin strips: metal beside the antenna can stop the Wi-Fi. <strong>Always follow the letters printed on your own board.</strong> Many pinout pictures from shops show the back of the board: there left and right are swapped.</p>
 <ul>
-<li>The two strips of one seat work together: join their DIN, their 5V and their G.</li>
+<li><strong>Three small cables with three wires each</strong> go from the box header to the LEDs, without joints on the way. LED seat on pin 6: contacts <strong>1, 5, 9</strong>. LED seat on pin 7: <strong>2, 6, 10</strong>. Eyes: <strong>3, 7, 8</strong>.</li>
+<li>The two strips of one seat work together: join their DIN, their 5V and their G with short wires at the bottom.</li>
 <li>One seat goes to pin <strong>6</strong>, the other to pin <strong>7</strong>. If you swap them, you can correct it later on the page.</li>
 <li>The arrows on the strips point <strong>up</strong>, so DIN is at the bottom.</li>
-<li>Eyes: pin <strong>5</strong> to DIN of the first eye, DOUT of the first to DIN of the second.</li>
-<li>All 5V go to <strong>5V</strong> of the ESP, all G go to <strong>G</strong>.</li>
+<li>Eyes: pin <strong>5</strong> to DIN of the first eye, DOUT of the first to DIN of the second. The letters are on the back of the round boards. 5V and GND go from the first eye to the second in the same way.</li>
+<li><strong>At the ESP:</strong> twist the three 5V wires into one end, solder it and cover it with heat shrink tube. Only this one end goes into the hole <strong>5V</strong>. Do the same with the three G wires and the hole <strong>G</strong>. On the LEDs, G is called GND.</li>
 <li><strong>The plug:</strong> everything between the ESP and the body goes through it. How to build it in: <a href="https://github.com/Kre0L/filin/blob/main/docs/panel_plug.md">the plug, step by step</a>.</li>
 <li>The order of the contacts differs between strips. Follow the letters on your strip, not the drawing.</li>
 </ul>
-<p><strong>The ten wires of the flat cable.</strong> Wire 1 is the red edge.</p>
+<p><strong>The ten wires of the flat cable.</strong> <strong>Count from the red edge:</strong> the red wire is 1, the other edge is 10. Count wire 4 too, then cut it off.</p>
 <table class="pins">
 <thead>
 <tr>
@@ -277,7 +278,11 @@
 <td data-l="Use">5V</td>
 </tr>
 <tr>
-<td data-l="Wires">4, 5, 6, 7</td>
+<td data-l="Wires">4</td>
+<td data-l="Use">not used, cut it off</td>
+</tr>
+<tr>
+<td data-l="Wires">5, 6, 7</td>
 <td data-l="Use">G</td>
 </tr>
 <tr>
@@ -312,17 +317,50 @@
 <h2 id="test-all-lights">Test all lights</h2>
 <p>Connect the owl as shown on <a href="index.html">this page</a>, or stay on the owl's own Wi-Fi, open <code>4.3.2.1</code> and tap <strong>Use the owl's own Wi-Fi</strong> (you can connect it later in <strong>Settings</strong>). Go to <strong>Settings &gt; Check the LEDs</strong> and step through all 14 pairs. Every pair must light up on both strips. Repair now, it is much harder later.</p>
 <h2 id="put-it-together">Put it together</h2>
-<p><a class="zoom" href="img/details.png" target="_blank" rel="noopener"><img alt="ESP seat, eye tubes and LED seats" src="img/details.png" /><span>Tap to open it large</span></a></p>
+<p>The numbers in the picture are the steps below.</p>
+<p><a class="zoom" href="img/details.png" target="_blank" rel="noopener"><img alt="Step 1: LED boards in the eye tubes, from the first DOUT to the second DIN. Step 2: two LED strips in their seat. Step 5: ESP in its seat, the wires cross and go to the pins. Step 6: contact bridge with the box header" src="img/details.png" /><span>Tap to open it large</span></a></p>
 <ol>
 <li><strong>Eyes:</strong> put each LED board into its tube from behind. The two small parts on the board go into the notches. Push the cover in from the front, tilted under the brow. Use a small drop of glue.</li>
 <li><strong>LED strips:</strong> stick two strips side by side into each seat, arrows up.</li>
 <li><strong>Test again</strong> before you glue anything else.</li>
 <li><strong>Tail</strong> from below and <strong>legs</strong> from the front, with glue.</li>
-<li><strong>ESP:</strong> antenna end under the lip, then press the USB end down until it clicks. Put the plug into its holder and the flat cable under the two bridges. Split the end of the cable below the second bridge: the 5V and G wires pass the lip of the ESP seat on one side, the three signal wires on the other, each on the side where its pins are. <strong>No wire over the middle of the lip:</strong> the Wi-Fi antenna sits there. The four small walls beside the cable stay empty.</li>
+<li><strong>ESP:</strong> antenna end under the lip, then press the USB end down until it clicks. Put the plug into its holder and the flat cable under the two bridges. Below the second bridge split the end of the cable: the 5V and G wires in one group, the three signal wires in the other. <strong>The two groups cross there</strong>, as in the picture. Then lead them <strong>around the ESP seat</strong>, one group on each side, and in to their pins from the side. <strong>Keep all wires away from the lip:</strong> the Wi-Fi antenna sits under it, and metal beside it can stop the Wi-Fi. Pins 20, 21 and 0 next to it stay empty. The four small walls beside the cable stay empty.</li>
 <li><strong>Socket in the body:</strong> glue in the contact bridge with the box header, <a href="https://github.com/Kre0L/filin/blob/main/docs/panel_plug.md">step by step here</a>.</li>
 <li><strong>Close it:</strong> hook the panel in at the bottom, swing it shut and put in the two screws. Do not squeeze a wire. Nothing may hang between the LED seats and the side openings, or it throws a shadow on the wings.</li>
 </ol>
 <p>Now go to <a href="index.html">part 1</a>.</p>
+<h2 id="wi-fi-or-start-problems">Wi-Fi or start problems</h2>
+<p>First try the board alone, without the flat cable. If it works then, a wire is the reason. Unplug the USB cable before you change anything.</p>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Problem">The Wi-Fi <code>filin</code> does not show up, is weak or drops</td>
+<td data-l="What to do">Keep pins <strong>20, 21 and 0</strong> empty. They sit beside the antenna, and a wire, solder or a pin strip there can stop the Wi-Fi. Lead all wires around the ESP seat</td>
+</tr>
+<tr>
+<td data-l="Problem">The board does not start with the wires on</td>
+<td data-l="What to do">Keep pins <strong>2, 8 and 9</strong> empty. The chip reads them when it starts, and a wrong level there can stop it. Then check that 5V and G are not joined</td>
+</tr>
+<tr>
+<td data-l="Problem">It starts, but restarts when the LEDs get bright</td>
+<td data-l="What to do">The USB adapter is too weak, or a 5V or G joint is bad. Use 2 A or more</td>
+</tr>
+<tr>
+<td data-l="Problem">Nothing happens after plugging in</td>
+<td data-l="What to do">Do not hold the BOOT button while you plug it in: the board then waits for new software. Unplug it and try again</td>
+</tr>
+<tr>
+<td data-l="Problem">The Wi-Fi is still bad with the board alone</td>
+<td data-l="What to do">Set <code>WIFI_LOW_POWER</code> to <code>1</code> near the top of <code>filin.ino</code> and upload again. It helps some boards with a poor antenna. If not, try another board</td>
+</tr>
+</tbody>
+</table>
 <h2 id="files">Files and license</h2>
 <p>Print files, software and this guide are free. The software has the MIT license. The 3D files, pictures and this guide have the CC BY-NC-SA 4.0 license: print, change and share them, name Kre0L, do not sell them.</p>
 <p><a class="end" href="https://github.com/Kre0L/filin">Everything is on GitHub</a></p>
