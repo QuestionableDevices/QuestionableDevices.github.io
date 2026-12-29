@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build your own owl</title>
+<meta name="claude:search" content="Building guide for the filin owl wall lamp: parts list with prices, 3D print settings, wiring diagram, software and assembly. Dark page with pictures of the parts.">
+<meta name="description" content="Print and build the filin owl lamp: parts with prices, print settings, wiring, software.">
+<meta name="theme-color" content="#0b0a0c">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Made by tools/release/make_site.py from docs/USER_GUIDE.md: do not edit here. -->
+<header class="hero light"><nav class="lang" aria-label="Language"><a href="guide.html" lang="en" hreflang="en" aria-current="page">EN</a><a href="guide_ru.html" lang="ru" hreflang="ru">RU</a></nav><img src="img/parts.jpg" alt="The printed parts of the owl and the small computer board" width="1600" height="900"><div class="w"><h1>Build your own owl</h1><p>Print it, solder a few wires, plug it in.</p><a class="built" href="index.html">Already built? Connect your owl</a></div></header>
+<div class="w doc"><nav aria-label="Contents"><a href="#safety-first">Safety</a><a href="#parts">Parts</a><a href="#print">Print</a><a href="#wires">Wires</a><a href="#put-the-software-on-the-board">Software</a><a href="#test-all-lights">Test lights</a><a href="#put-it-together">Put it together</a></nav>
+<article>
+<h2 id="safety-first">Safety first</h2>
+<ul>
+<li><strong>Test version, December 2026:</strong> this owl has not been built as a whole yet. Fits, strength and light come from the 3D model.</li>
+<li>Use a good 5 V USB adapter with 2 A or more.</li>
+<li>How warm the closed body gets has not been measured yet. Do not leave the owl on without watching it, and never cover it.</li>
+<li>Do not look into the lights from close by.</li>
+<li>Unplug the owl before you open it.</li>
+</ul>
+<p>You need a 3D printer with a bed of 256 x 256 mm, a soldering iron, and an evening or two.</p>
+<h2 id="parts">Parts</h2>
+<p><strong>One owl costs about $15 in parts, or $28 with the USB adapter.</strong></p>
+<p><strong>To buy</strong> (prices in US dollars, found in online shops on 28 December 2026, without tax and shipping)</p>
+<table class="num parts">
+<thead>
+<tr>
+<th>No.</th>
+<th>Part</th>
+<th>Amount</th>
+<th>What it is for</th>
+<th>Cost in one owl</th>
+<th>Pack used for the price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="No.">1</td>
+<td data-l="Part">ESP32-C3 Super Mini</td>
+<td data-l="Amount">1</td>
+<td data-l="What it is for">The small computer with Wi-Fi. 18 x 22.8 mm, USB-C</td>
+<td data-l="Cost in one owl">$5.95</td>
+<td data-l="Pack used for the price">1 for $5.95</td>
+</tr>
+<tr>
+<td data-l="No.">2</td>
+<td data-l="Part">LED strip WS2812B, 5 V, 100 LEDs per meter, 10 mm wide, IP30</td>
+<td data-l="Amount">28 LEDs</td>
+<td data-l="What it is for">The wings. Cut into 4 pieces of 7 LEDs. IP30 means without a rubber coating</td>
+<td data-l="Cost in one owl">$2.52</td>
+<td data-l="Pack used for the price">1 m for $8.99</td>
+</tr>
+<tr>
+<td data-l="No.">3</td>
+<td data-l="Part">Round WS2812B boards, 10 mm, one LED each</td>
+<td data-l="Amount">2</td>
+<td data-l="What it is for">The eyes</td>
+<td data-l="Cost in one owl">$0.32</td>
+<td data-l="Pack used for the price">100 for $15.99</td>
+</tr>
+<tr>
+<td data-l="No.">4</td>
+<td data-l="Part">Plug FC-10P, 2 x 5 contacts, 2.54 mm</td>
+<td data-l="Amount">1</td>
+<td data-l="What it is for">On the back panel. Closing the panel makes the connection</td>
+<td data-l="Cost in one owl">$0.52</td>
+<td data-l="Pack used for the price">25 for $12.91</td>
+</tr>
+<tr>
+<td data-l="No.">5</td>
+<td data-l="Part">Box header DC3-10P, 2 x 5, 2.54 mm, straight</td>
+<td data-l="Amount">1</td>
+<td data-l="What it is for">In the body, takes the plug</td>
+<td data-l="Cost in one owl">$0.29</td>
+<td data-l="Pack used for the price">36 for $10.34</td>
+</tr>
+<tr>
+<td data-l="No.">6</td>
+<td data-l="Part">Flat cable, 10 wires, 28 AWG, 1.27 mm spacing</td>
+<td data-l="Amount">10 cm, buy 15</td>
+<td data-l="What it is for">From the board to the plug</td>
+<td data-l="Cost in one owl">$0.40</td>
+<td data-l="Pack used for the price">3 m for $7.98</td>
+</tr>
+<tr>
+<td data-l="No.">7</td>
+<td data-l="Part">M3 screws with a round head, 10 or 12 mm</td>
+<td data-l="Amount">2</td>
+<td data-l="What it is for">Close the back panel. Not longer than 13 mm, head up to 7 mm wide</td>
+<td data-l="Cost in one owl">$0.32</td>
+<td data-l="Pack used for the price">50 for about $8</td>
+</tr>
+<tr>
+<td data-l="No.">8</td>
+<td data-l="Part">Thin wire, about 26 AWG, three colors</td>
+<td data-l="Amount">about 2 m</td>
+<td data-l="What it is for">From the LEDs to the box header</td>
+<td data-l="Cost in one owl">$0.50</td>
+<td data-l="Pack used for the price">set for about $12 *</td>
+</tr>
+<tr>
+<td data-l="No.">9</td>
+<td data-l="Part">PLA or PETG, dark</td>
+<td data-l="Amount">about 230 g</td>
+<td data-l="What it is for">Body, legs, tail, panel, bridge</td>
+<td data-l="Cost in one owl">$3.22</td>
+<td data-l="Pack used for the price">1 kg for $13.99</td>
+</tr>
+<tr>
+<td data-l="No.">10</td>
+<td data-l="Part">PLA or PETG, white</td>
+<td data-l="Amount">about 15 g</td>
+<td data-l="What it is for">First layers of the panel, eye covers. Same material as the dark one</td>
+<td data-l="Cost in one owl">$0.21</td>
+<td data-l="Pack used for the price">1 kg for $13.99</td>
+</tr>
+<tr>
+<td data-l="No.">11</td>
+<td data-l="Part">Glue, slow epoxy</td>
+<td data-l="Amount">a little</td>
+<td data-l="What it is for">Eyes, tail, legs, bridge, box header</td>
+<td data-l="Cost in one owl">$0.50</td>
+<td data-l="Pack used for the price">about $6 *</td>
+</tr>
+<tr>
+<td data-l="No.">12</td>
+<td data-l="Part">USB adapter 5 V, 2 A or more, with USB-C cable</td>
+<td data-l="Amount">1</td>
+<td data-l="What it is for">Buy one with a safety mark (UL or ETL in the USA). The USB-C plug must be narrower than 13 mm</td>
+<td data-l="Cost in one owl">$12.99</td>
+<td data-l="Pack used for the price">1 for $12.99</td>
+</tr>
+</tbody>
+</table>
+<p>If you have nothing at home and buy every pack, you pay about $130 once. Many parts are then left over, so share them with a friend or look for single pieces. Prices change, and * is an estimate.</p>
+<p>You also need two wall screws, solder, and a multimeter.</p>
+<p><strong>To print</strong></p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Part</th>
+<th>Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="File"><code>1a_back_panel_qr.stl</code> and <code>1b_tail.stl</code></td>
+<td data-l="Part">Back panel with the two codes, tail</td>
+<td data-l="Weight">about 40 g together, with supports</td>
+</tr>
+<tr>
+<td data-l="File"><code>2_body.stl</code></td>
+<td data-l="Part">Body</td>
+<td data-l="Weight">163 g with supports</td>
+</tr>
+<tr>
+<td data-l="File"><code>3_legs.stl</code></td>
+<td data-l="Part">Two legs</td>
+<td data-l="Weight">29 g with supports</td>
+</tr>
+<tr>
+<td data-l="File"><code>4_eye_covers.stl</code></td>
+<td data-l="Part">Eye covers, two pairs, one is spare</td>
+<td data-l="Weight">1 g</td>
+</tr>
+<tr>
+<td data-l="File"><code>5_contact_bridge.stl</code></td>
+<td data-l="Part">Bridge that holds the box header</td>
+<td data-l="Weight">2 g</td>
+</tr>
+</tbody>
+</table>
+<h2 id="print">Print</h2>
+<p>Settings for all parts: 0.4 mm nozzle, 0.2 mm layers, 3 walls, 15 % infill. The files are in the folder <code>print</code> and already lie the right way. Do not turn them.</p>
+<table class="num">
+<thead>
+<tr>
+<th>Order</th>
+<th>File</th>
+<th>Supports</th>
+<th>Brim</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Order">1</td>
+<td data-l="File"><code>5_contact_bridge.stl</code></td>
+<td data-l="Supports"><strong>off</strong></td>
+<td data-l="Brim">no</td>
+<td data-l="Notes">Small, so print it first. Try the box header in it: it must slide in with a little play. If you know that yours fits, print it together with the back panel</td>
+</tr>
+<tr>
+<td data-l="Order">2</td>
+<td data-l="File"><code>1a_back_panel_qr.stl</code></td>
+<td data-l="Supports"><strong>off</strong></td>
+<td data-l="Brim">no</td>
+<td data-l="Notes">Two colors, see below</td>
+</tr>
+<tr>
+<td data-l="Order">3</td>
+<td data-l="File"><code>1b_tail.stl</code></td>
+<td data-l="Supports">on, tree, 35 degrees</td>
+<td data-l="Brim">no</td>
+<td data-l="Notes">Hollow behind, so the light can pass. Take all supports out: what stays there makes a shadow</td>
+</tr>
+<tr>
+<td data-l="Order">4</td>
+<td data-l="File"><code>2_body.stl</code></td>
+<td data-l="Supports">on, tree, 35 degrees</td>
+<td data-l="Brim">5 mm</td>
+<td data-l="Notes">About 9 hours</td>
+</tr>
+<tr>
+<td data-l="Order">5</td>
+<td data-l="File"><code>3_legs.stl</code></td>
+<td data-l="Supports">on, tree, 35 degrees</td>
+<td data-l="Brim">5 mm</td>
+<td data-l="Notes"></td>
+</tr>
+<tr>
+<td data-l="Order">6</td>
+<td data-l="File"><code>4_eye_covers.stl</code></td>
+<td data-l="Supports">on</td>
+<td data-l="Brim">no</td>
+<td data-l="Notes">White, 0.12 mm layers. Two pairs, one is spare</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The back panel in two colors</strong></p>
+<ol>
+<li>Start with white. The first layer must also be 0.2 mm high.</li>
+<li>Pause at layer 4 and change to the dark filament.</li>
+<li>Break off the two small blocks under the hooks.</li>
+</ol>
+<p><img alt="Back panel seen from the wall" src="img/back_panel.png" /></p>
+<p><strong>Before you print the body, check the panel:</strong></p>
+<ul>
+<li>The phone can read the big code.</li>
+<li>The ESP board clicks into its seat.</li>
+<li>The screw heads fit into their pockets.</li>
+</ul>
+<p><strong>The body:</strong> watch the first layer, it stands on a narrow rim. Afterward pull the supports out through the open back with long pliers. Wear eye protection, and be careful with the thin edges of the openings.</p>
+<h2 id="wires">Wires</h2>
+<p><a class="zoom" href="img/wiring.png" target="_blank" rel="noopener"><img alt="Wiring diagram" src="img/wiring.png" /><span>Tap to open it large</span></a></p>
+<p>The drawing shows which pins to use, not where they sit on the board.</p>
+<ul>
+<li>The two strips of one seat work together: join their DIN, their 5V and their G.</li>
+<li>One seat goes to pin <strong>6</strong>, the other to pin <strong>7</strong>. If you swap them, you can correct it later on the page.</li>
+<li>The arrows on the strips point <strong>up</strong>, so DIN is at the bottom.</li>
+<li>Eyes: pin <strong>5</strong> to DIN of the first eye, DOUT of the first to DIN of the second.</li>
+<li>All 5V go to <strong>5V</strong> of the ESP, all G go to <strong>G</strong>.</li>
+<li><strong>The plug:</strong> everything between the ESP and the body goes through it. How to build it in: <a href="https://github.com/Kre0L/filin/blob/main/docs/panel_plug.md">the plug, step by step</a>.</li>
+<li>The order of the contacts differs between strips. Follow the letters on your strip, not the drawing.</li>
+</ul>
+<p><strong>The ten wires of the flat cable.</strong> Wire 1 is the red edge.</p>
+<table class="pins">
+<thead>
+<tr>
+<th>Wires</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-l="Wires">1, 2, 3</td>
+<td data-l="Use">5V</td>
+</tr>
+<tr>
+<td data-l="Wires">4, 5, 6, 7</td>
+<td data-l="Use">G</td>
+</tr>
+<tr>
+<td data-l="Wires">8</td>
+<td data-l="Use">pin 5, eyes</td>
+</tr>
+<tr>
+<td data-l="Wires">9</td>
+<td data-l="Use">pin 6, one LED seat</td>
+</tr>
+<tr>
+<td data-l="Wires">10</td>
+<td data-l="Use">pin 7, the other LED seat</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Never swap 5V and G: the LEDs die.</strong> On the solder side of the box header the order is mirrored. Plug the cable in by hand first, find each pin with the beeper of a multimeter and mark it. Check that 5V and G are not joined before you switch it on for the first time.</p>
+</blockquote>
+<h2 id="put-the-software-on-the-board">Put the software on the board</h2>
+<p>Do this <strong>before</strong> you close the owl.</p>
+<ol>
+<li>Install the <a href="https://www.arduino.cc/en/software">Arduino IDE</a>.</li>
+<li>In the Boards Manager install <strong>esp32 by Espressif</strong>, version 3.3.</li>
+<li>In the Library Manager install <strong>Adafruit NeoPixel</strong>.</li>
+<li>Download this project and unpack it. <strong>Rename the folder to <code>filin</code></strong>, or the Arduino IDE does not find all files. Open <code>filin.ino</code> in it.</li>
+<li>Choose the board <strong>ESP32C3 Dev Module</strong> and the port of your board.</li>
+<li><strong>If you update an owl that is already in use:</strong> in the menu <strong>Tools</strong>, "Erase All Flash Before Sketch Upload" must be <strong>Disabled</strong>. Otherwise your scenes and the Wi-Fi settings are lost.</li>
+<li>Click <strong>Upload</strong>.</li>
+</ol>
+<p>No port to choose? Hold the BOOT button on the board while you plug it in.</p>
+<h2 id="test-all-lights">Test all lights</h2>
+<p>Connect the owl as shown on <a href="index.html">this page</a>, or stay on the owl's own Wi-Fi, open <code>4.3.2.1</code> and tap <strong>Use the owl's own Wi-Fi</strong> (you can connect it later in <strong>Settings</strong>). Go to <strong>Settings &gt; Check the LEDs</strong> and step through all 14 pairs. Every pair must light up on both strips. Repair now, it is much harder later.</p>
+<h2 id="put-it-together">Put it together</h2>
+<p><a class="zoom" href="img/details.png" target="_blank" rel="noopener"><img alt="ESP seat, eye tubes and LED seats" src="img/details.png" /><span>Tap to open it large</span></a></p>
+<ol>
+<li><strong>Eyes:</strong> put each LED board into its tube from behind. The two small parts on the board go into the notches. Push the cover in from the front, tilted under the brow. Use a small drop of glue.</li>
+<li><strong>LED strips:</strong> stick two strips side by side into each seat, arrows up.</li>
+<li><strong>Test again</strong> before you glue anything else.</li>
+<li><strong>Tail</strong> from below and <strong>legs</strong> from the front, with glue.</li>
+<li><strong>ESP:</strong> antenna end under the lip, then press the USB end down until it clicks. Put the plug into its holder and the flat cable under the two bridges. Split the end of the cable below the second bridge: the 5V and G wires pass the lip of the ESP seat on one side, the three signal wires on the other, each on the side where its pins are. <strong>No wire over the middle of the lip:</strong> the Wi-Fi antenna sits there. The four small walls beside the cable stay empty.</li>
+<li><strong>Socket in the body:</strong> glue in the contact bridge with the box header, <a href="https://github.com/Kre0L/filin/blob/main/docs/panel_plug.md">step by step here</a>.</li>
+<li><strong>Close it:</strong> hook the panel in at the bottom, swing it shut and put in the two screws. Do not squeeze a wire. Nothing may hang between the LED seats and the side openings, or it throws a shadow on the wings.</li>
+</ol>
+<p>Now go to <a href="index.html">part 1</a>.</p>
+<h2 id="files">Files and license</h2>
+<p>Print files, software and this guide are free. The software has the MIT license. The 3D files, pictures and this guide have the CC BY-NC-SA 4.0 license: print, change and share them, name Kre0L, do not sell them.</p>
+<p><a class="end" href="https://github.com/Kre0L/filin">Everything is on GitHub</a></p>
+</article></div>
+<footer class="w"><p>filin is a free project by Kre0L, made with help from Claude (Anthropic) and Antigravity (Google).</p><p>The parts picture was made with AI from the 3D model.</p><p><a class="end" href="index.html">Connect a finished owl</a></p></footer>
+<script>
+document.querySelectorAll('.lang a').forEach(a=>a.onclick=()=>{a.hash=location.hash;try{localStorage.setItem('lang',a.lang)}catch(e){}});   // the same place in the other language, and index.html remembers it
+</script>
+</body>
+</html>
