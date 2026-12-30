@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Build your own owl</title>
-<meta name="claude:search" content="Building guide for the filin owl wall lamp: parts list with prices, 3D print settings, wiring diagram, software and assembly. Dark page with pictures of the parts.">
-<meta name="description" content="Print and build the filin owl lamp: parts with prices, print settings, wiring, software.">
+<meta name="claude:search" content="Building guide for the Filin owl wall lamp: parts list with prices, 3D print settings, wiring diagram, software and assembly. Dark page with pictures of the parts.">
+<meta name="description" content="Print and build the Filin owl lamp: parts with prices, print settings, wiring, software.">
 <meta name="theme-color" content="#0b0a0c">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
@@ -13,15 +13,22 @@
 <body>
 <!-- Made by tools/release/make_site.py from docs/USER_GUIDE.md: do not edit here. -->
 <header class="hero light"><nav class="lang" aria-label="Language"><a href="guide.html" lang="en" hreflang="en" aria-current="page">EN</a><a href="guide_ru.html" lang="ru" hreflang="ru">RU</a></nav><img src="img/parts.jpg" alt="The printed parts of the owl and the small computer board" width="1600" height="900"><div class="w"><h1>Build your own owl</h1><p>Print it, solder a few wires, plug it in.</p><a class="built" href="index.html">Already built? Connect your owl</a></div></header>
-<div class="w doc"><nav aria-label="Contents"><a href="#safety-first">Safety</a><a href="#parts">Parts</a><a href="#print">Print</a><a href="#wires">Wires</a><a href="#put-the-software-on-the-board">Software</a><a href="#test-all-lights">Test lights</a><a href="#put-it-together">Put it together</a><a href="#wi-fi-or-start-problems">Problems</a></nav>
+<div class="w doc"><nav aria-label="Contents"><a href="#safety-first">Safety</a><a href="#what-is-tested">What is tested</a><a href="#parts">Parts</a><a href="#print">Print</a><a href="#wires">Wires</a><a href="#put-the-software-on-the-board">Software</a><a href="#test-all-lights">Test lights</a><a href="#put-it-together">Put it together</a><a href="#wi-fi-or-start-problems">Problems</a></nav>
 <article>
 <h2 id="safety-first">Safety first</h2>
 <ul>
-<li><strong>Test version, December 2026:</strong> this owl has not been built as a whole yet. Fits, strength and light come from the 3D model.</li>
+<li><strong>Test version, December 2026:</strong> the first complete owl was printed on 29 December 2026. Some points are not confirmed yet, see <a href="#what-is-tested">What is tested</a>.</li>
 <li>Use a good 5 V USB adapter with 2 A or more.</li>
 <li>How warm the closed body gets has not been measured yet. Do not leave the owl on without watching it, and never cover it.</li>
 <li>Do not look into the lights from close by.</li>
 <li>Unplug the owl before you open it.</li>
+</ul>
+<h2 id="what-is-tested">What is tested</h2>
+<ul>
+<li><strong>Tried on printed test pieces:</strong> the panel closes, the USB cable fits with the panel closed, ESP seat, plug holder, screws, LED strip seat, LED board in the eye, thickness of the eye cover, tail and legs fit.</li>
+<li><strong>Not confirmed yet:</strong> the four lines on the back panel (not printed yet), the ledge of the eye covers on all sides, the stops for the bridge, the holes for the buttons, the open tail, the bridge glued in with a wired plug.</li>
+<li><strong>Not measured:</strong> the light on the wall and the heat in the body. The newest software has not run on a real lamp yet.</li>
+<li><strong>Light, only calculated:</strong> compared with the body before, the horns get 1 % less and the lower beams 2 to 3 % more. The wings stay the same.</li>
 </ul>
 <p>You need a 3D printer with a bed of 256 x 256 mm, a soldering iron, and an evening or two.</p>
 <h2 id="parts">Parts</h2>
@@ -91,9 +98,9 @@
 </tr>
 <tr>
 <td data-l="No.">7</td>
-<td data-l="Part">M3 screws with a round head, 10 or 12 mm</td>
+<td data-l="Part">M3 screws with a round head, 6 to 12 mm</td>
 <td data-l="Amount">2</td>
-<td data-l="What it is for">Close the back panel. Not longer than 13 mm, head up to 7 mm wide</td>
+<td data-l="What it is for">Close the back panel. 8 mm or longer is better, never longer than 13 mm. Head up to 7 mm wide</td>
 <td data-l="Cost in one owl">$0.32</td>
 <td data-l="Pack used for the price">50 for about $8</td>
 </tr>
@@ -108,24 +115,24 @@
 <tr>
 <td data-l="No.">9</td>
 <td data-l="Part">PLA or PETG, dark</td>
-<td data-l="Amount">about 230 g</td>
+<td data-l="Amount">about 240 g</td>
 <td data-l="What it is for">Body, legs, tail, panel, bridge</td>
-<td data-l="Cost in one owl">$3.22</td>
+<td data-l="Cost in one owl">$3.36</td>
 <td data-l="Pack used for the price">1 kg for $13.99</td>
 </tr>
 <tr>
 <td data-l="No.">10</td>
 <td data-l="Part">PLA or PETG, white</td>
-<td data-l="Amount">about 15 g</td>
-<td data-l="What it is for">First layers of the panel, eye covers. Same material as the dark one</td>
-<td data-l="Cost in one owl">$0.21</td>
+<td data-l="Amount">about 1 g</td>
+<td data-l="What it is for">Eye covers. Any white rest is enough</td>
+<td data-l="Cost in one owl">$0.01</td>
 <td data-l="Pack used for the price">1 kg for $13.99</td>
 </tr>
 <tr>
 <td data-l="No.">11</td>
 <td data-l="Part">Glue, slow epoxy</td>
 <td data-l="Amount">a little</td>
-<td data-l="What it is for">Eyes, tail, legs, bridge, box header</td>
+<td data-l="What it is for">Eye covers, tail, legs, bridge, box header</td>
 <td data-l="Cost in one owl">$0.50</td>
 <td data-l="Pack used for the price">about $6 *</td>
 </tr>
@@ -140,7 +147,7 @@
 </tbody>
 </table>
 <p>If you have nothing at home and buy every pack, you pay about $130 once. Many parts are then left over, so share them with a friend or look for single pieces. Prices change, and * is an estimate.</p>
-<p>You also need two wall screws, solder, some heat shrink tube, and a multimeter.</p>
+<p>You also need two wall screws, solder, some heat shrink tube, a multimeter, hot glue for the eye boards, and sandpaper.</p>
 <p><strong>To print</strong></p>
 <table>
 <thead>
@@ -152,8 +159,8 @@
 </thead>
 <tbody>
 <tr>
-<td data-l="File"><code>1a_back_panel_qr.stl</code> and <code>1b_tail.stl</code></td>
-<td data-l="Part">Back panel with the two codes, tail</td>
+<td data-l="File"><code>1a_back_panel.stl</code> and <code>1b_tail.stl</code></td>
+<td data-l="Part">Back panel, tail</td>
 <td data-l="Weight">about 40 g together, with supports</td>
 </tr>
 <tr>
@@ -168,7 +175,7 @@
 </tr>
 <tr>
 <td data-l="File"><code>4_eye_covers.stl</code></td>
-<td data-l="Part">Eye covers, two pairs, one is spare</td>
+<td data-l="Part">Eye covers, one pair</td>
 <td data-l="Weight">1 g</td>
 </tr>
 <tr>
@@ -196,14 +203,14 @@
 <td data-l="File"><code>5_contact_bridge.stl</code></td>
 <td data-l="Supports"><strong>off</strong></td>
 <td data-l="Brim">no</td>
-<td data-l="Notes">Small, so print it first. Try the box header in it: it must slide in with a little play. If you know that yours fits, print it together with the back panel</td>
+<td data-l="Notes">Small, so print it first. Try the box header in it: it goes in from the side without feet, with a little play, up to the rim. If you know that yours fits, print it together with the back panel</td>
 </tr>
 <tr>
 <td data-l="Order">2</td>
-<td data-l="File"><code>1a_back_panel_qr.stl</code></td>
+<td data-l="File"><code>1a_back_panel.stl</code></td>
 <td data-l="Supports"><strong>off</strong></td>
 <td data-l="Brim">no</td>
-<td data-l="Notes">Two colors, see below</td>
+<td data-l="Notes">One color, any color</td>
 </tr>
 <tr>
 <td data-l="Order">3</td>
@@ -217,7 +224,7 @@
 <td data-l="File"><code>2_body.stl</code></td>
 <td data-l="Supports">on, tree, 35 degrees</td>
 <td data-l="Brim">5 mm</td>
-<td data-l="Notes">About 9 hours</td>
+<td data-l="Notes">About 9 hours. Same version as the back panel, see below</td>
 </tr>
 <tr>
 <td data-l="Order">5</td>
@@ -229,27 +236,24 @@
 <tr>
 <td data-l="Order">6</td>
 <td data-l="File"><code>4_eye_covers.stl</code></td>
-<td data-l="Supports">on</td>
+<td data-l="Supports"><strong>off</strong></td>
 <td data-l="Brim">no</td>
-<td data-l="Notes">White, 0.12 mm layers. Two pairs, one is spare</td>
+<td data-l="Notes">White, 0.6 mm thick, 0.2 mm layers. One pair</td>
 </tr>
 </tbody>
 </table>
-<p><strong>The back panel in two colors</strong></p>
-<ol>
-<li>Start with white. The first layer must also be 0.2 mm high.</li>
-<li>Pause at layer 4 and change to the dark filament.</li>
-<li>Break off the two small blocks under the hooks.</li>
-</ol>
-<p><img alt="Back panel seen from the wall" src="img/back_panel.png" /></p>
+<blockquote>
+<p><strong>Body and back panel must be from the same version.</strong> Since 29 December 2026 the hooks of the panel sit in another place. An older panel does not close on this body, and this panel does not close on an older body. If you have an older body, keep the older panel, or print both again. <a href="https://github.com/QuestionableDevices/filin/tree/04c0fa6/print">The older files are here</a>.</p>
+</blockquote>
+<p><strong>The back panel, seen from the wall.</strong> The text on it says how to connect the owl.</p>
+<p><img alt="Back panel seen from the wall, with the lines: Connect to me. Wi-Fi: filin. Password: filinlight. Open http://4.3.2.1. Below them the holes for RESET and BOOT" src="img/back_panel.png" /></p>
 <p><strong>Before you print the body, check the panel:</strong></p>
 <ul>
-<li>The phone can read the big code.</li>
+<li>You can read the four lines, from CONNECT TO ME to the address.</li>
 <li>The ESP board clicks into its seat.</li>
 <li>The screw heads fit into their pockets.</li>
 </ul>
 <p><strong>The body:</strong> watch the first layer, it stands on a narrow rim. Afterward pull the supports out through the open back with long pliers. Wear eye protection, and be careful with the thin edges of the openings.</p>
-<p>Body file changed on 29 December 2026: open eyes, simpler inside, and a little more room for the eye LED. An owl printed from an older file still works. If its cover does not sit flat, the LED touches it: sand the back of the cover a little. If you have printed the very first file, cut the thin wall in front of the eye LED away before you put the LED in. Wear eye protection.</p>
 <h2 id="wires">Wires</h2>
 <p><a class="zoom" href="img/wiring.png" target="_blank" rel="noopener"><img alt="Wiring diagram" src="img/wiring.png" /><span>Tap to open it large</span></a></p>
 <p>The small numbers are the ten contacts of the plug. The same number below the line is the same contact on the side of the body. Here you see where the pins sit on the board:</p>
@@ -316,25 +320,36 @@
 </ol>
 <p>No port to choose? Hold the BOOT button on the board while you plug it in.</p>
 <h2 id="test-all-lights">Test all lights</h2>
-<p>Connect the owl as shown on <a href="index.html">this page</a>, or stay on the owl's own Wi-Fi, open <code>4.3.2.1</code> and tap <strong>Use the owl's own Wi-Fi</strong> (you can connect it later in <strong>Settings</strong>). Go to <strong>Settings &gt; Check the LEDs</strong> and step through all 14 pairs. Every pair must light up on both strips. Repair now, it is much harder later.</p>
+<p>Connect the owl as shown on <a href="index.html">this page</a>, or stay on the owl's own Wi-Fi, open <code>http://4.3.2.1</code> and tap <strong>Use the owl's own Wi-Fi</strong> (you can connect it later in <strong>Settings</strong>). Go to <strong>Settings &gt; Check the LEDs</strong> and step through all 14 pairs. Every pair must light up on both strips. Repair now, it is much harder later.</p>
 <h2 id="put-it-together">Put it together</h2>
 <p><strong>The body and its three cables</strong></p>
 <p><a class="zoom" href="img/body.png" target="_blank" rel="noopener"><picture><source media="(max-width:719px)" srcset="img/body_phone.png"><img alt="Left: the open body from behind, with the bridge, the box header, the LED seats and the three cables. Right: the solder side of the box header with the numbers of its ten contacts" src="img/body.png" /></picture><span>Tap to open it large</span></a></p>
 <ul>
 <li><strong>Left (or top), the open body from behind:</strong> the orange bridge is glued to the two screw posts and holds the box header. One cable goes to each LED seat (1, 5, 9 and 2, 6, 10), one to the first eye (3, 7, 8).</li>
-<li><strong>Right (or bottom), the solder side of the box header, seen from inside the owl:</strong> slot up, the contacts 1, 3, 5, 7, 9 are above and 2, 4, 6, 8, 10 below. This is the usual order, not compared with a real part. <strong>Check each pin with the beeper of a multimeter:</strong> if it says something else than the picture, the beeper is right.</li>
+<li><strong>Right (or bottom), the solder side of the box header, seen from inside the owl:</strong> slot up, the contacts 1, 3, 5, 7, 9 are above and 2, 4, 6, 8, 10 below. This is the usual order, not compared with a real part. Digits printed on the box header can be a mold number, not contact numbers. <strong>Check each pin with the beeper of a multimeter:</strong> if it says something else than the picture, the beeper is right.</li>
 <li><strong>Keep the middle of the head free: the light for the beams above the head crosses there.</strong> Bend all wires flat against the back of the box header and lead them out to both sides, along the arms of the bridge to the screw posts. From there go forward along the outer wall of the head. Then lead the two LED cables down the front wall between the two LED seats and solder them to the lower end of the strips. Fix the wires with small drops of glue. Cut the wires for the LED seats 18 cm long, for the first eye 10 cm, between the two eyes 6 cm.</li>
 </ul>
 <p><strong>Step by step.</strong> The large numbers in this picture are the steps below.</p>
-<p><a class="zoom" href="img/details.png" target="_blank" rel="noopener"><img alt="Step 1: LED boards in their holes in the flat inner wall, the cable 3, 7, 8 comes from the box header to the first DIN, then from the first DOUT to the second DIN. Step 2: two LED strips in their seat. Step 5: ESP in its seat, the wires cross and go to the pins. Step 6: contact bridge with the box header" src="img/details.png" /><span>Tap to open it large</span></a></p>
+<p><a class="zoom" href="img/details.png" target="_blank" rel="noopener"><img alt="Step 1: LED boards on their round seats in the flat inner wall, the cable 3, 7, 8 comes from the box header to the first DIN, then from the first DOUT to the second DIN. Step 2: two LED strips in their seat. Step 5: contact bridge with the box header. Step 6: ESP in its seat, the wires cross and go to the pins" src="img/details.png" /><span>Tap to open it large</span></a></p>
 <ol>
-<li><strong>Eyes:</strong> put each LED board into its hole in the flat inner wall from behind. The two small parts on the board go into the notches. Push the cover in from the front, tilted under the brow. The cover must not touch the LED. Use a small drop of glue. The numbers 3, 7 and 8 in this picture are contacts of the box header, not pins of the ESP. The orange bridge is glued in later, in step 6.</li>
-<li><strong>LED strips:</strong> stick two strips side by side into each seat, arrows up.</li>
+<li><strong>Eyes:</strong> put each LED board into its hole from behind, until it lies on the round slope. The two small parts on it go into the two slots. Fix it with <strong>hot glue, so you can change it later.</strong> No super glue or epoxy there. Lay the cover flat onto its ledge from the front, with a tiny drop of glue. The cover must not touch the LED. The numbers 3, 7 and 8 in this picture are contacts of the box header, not pins of the ESP. The orange bridge is glued in later, in step 5.</li>
+<li><strong>LED strips:</strong> stick two strips side by side into each seat, arrows up. Push all four <strong>down</strong> to the lower end of the seat, both seats the same: 2 mm in height turns the wings by about 2 degrees.</li>
 <li><strong>Test again</strong> before you glue anything else.</li>
-<li><strong>Tail</strong> from below and <strong>legs</strong> from the front, with glue.</li>
-<li><strong>ESP:</strong> antenna end under the lip, then press the USB end down until it clicks. Put the plug into its holder and the flat cable under the two bridges. Below the second bridge split the end of the cable: the 5V and G wires in one group, the three signal wires in the other. <strong>The two groups cross there</strong>, as in the picture. Then lead them <strong>around the ESP seat</strong>, one group on each side, and in to their pins from the side. <strong>Keep all wires away from the lip:</strong> the Wi-Fi antenna sits under it, and metal beside it can stop the Wi-Fi. Pins 20, 21 and 0 next to it stay empty. The four small walls beside the cable stay empty, unless you add the <a href="https://github.com/QuestionableDevices/filin/blob/main/MIC.md">optional microphone</a>, which nobody has tested yet.</li>
-<li><strong>Socket in the body:</strong> glue in the contact bridge with the box header, <a href="https://github.com/QuestionableDevices/filin/blob/main/docs/panel_plug.md">step by step here</a>.</li>
+<li><strong>Tail and legs:</strong> push the tail in from below. Push only on its solid middle, not on the thin feathers. A drop of glue holds it. <strong>The legs go in from the side, level, toward the middle of the owl. Not from the front.</strong> If a leg catches, tilt it a little, do not use force. The legs do not hold without glue: sand the flat face, use slow epoxy, and tape them until it is hard.</li>
+<li><strong>Bridge with the box header:</strong> glue it in now, while the panel is still empty. The five steps are below.</li>
+<li><strong>ESP and plug:</strong> antenna end under the lip, then press the USB end down until it clicks. Put the plug into its holder and the flat cable under the two bridges. Below the second bridge split the end of the cable: the 5V and G wires in one group, the three signal wires in the other. <strong>The two groups cross there</strong>, as in the picture. Then lead them <strong>around the ESP seat</strong>, one group on each side, and in to their pins from the side. <strong>Keep all wires away from the lip:</strong> the Wi-Fi antenna sits under it, and metal beside it can stop the Wi-Fi. Pins 20, 21 and 0 next to it stay empty. The four small walls beside the cable stay empty, unless you add the <a href="https://github.com/QuestionableDevices/filin/blob/main/MIC.md">optional microphone</a>, which nobody has tested yet.</li>
 <li><strong>Close it:</strong> hook the panel in at the bottom, swing it shut and put in the two screws. Do not squeeze a wire. Nothing may hang between the LED seats and the side openings, or it throws a shadow on the wings.</li>
+</ol>
+<p><strong>The legs (step 4)</strong></p>
+<p><a class="zoom" href="img/legs.png" target="_blank" rel="noopener"><img alt="Left: the owl from the front, both legs are pushed in from the side, level. Right: cut through the peg of one leg, with the flat face that gets the glue" src="img/legs.png" /><span>Tap to open it large</span></a></p>
+<p><strong>The bridge (step 5)</strong></p>
+<p><a class="zoom" href="img/bridge.png" target="_blank" rel="noopener"><img alt="Left: back panel, bridge and box header pulled apart. The four feet of the bridge point toward the panel, its arms toward the head. The box header goes in from the side without feet, slot toward the head, solder pins toward the room. Right: the two stops on the screw posts" src="img/bridge.png" /><span>Tap to open it large</span></a></p>
+<ol>
+<li>Solder the three cables to the box header, if you have not done it yet.</li>
+<li>Glue the box header into the bridge on the table. It goes in from the side without feet, with its mouth against the rim and the slot toward the head. Keep the glue out of the mouth.</li>
+<li>Try it dry first. Then glue the bridge against the stops of the two screw posts, feet toward the panel. No glue on the feet or on the ends of the posts.</li>
+<li>Close the panel <strong>without the plug</strong> and screw it. It pushes the bridge level. Let the glue set.</li>
+<li>Open it. The plug comes in step 6 above, then you close the panel for good.</li>
 </ol>
 <p>Now go to <a href="index.html">part 1</a>.</p>
 <h2 id="wi-fi-or-start-problems">Wi-Fi or start problems</h2>
@@ -373,7 +388,7 @@
 <p>Print files, software and this guide are free. The software has the MIT license. The 3D files, pictures and this guide have the CC BY-NC-SA 4.0 license: print, change and share them, name Kre0L, do not sell them.</p>
 <p><a class="end" href="https://github.com/QuestionableDevices/filin">Everything is on GitHub</a></p>
 </article></div>
-<footer class="w"><p>filin is a free project by Kre0L, made with help from Claude (Anthropic) and Antigravity (Google).</p><p>The parts picture was made with AI from the 3D model.</p><p><a class="end" href="index.html">Connect a finished owl</a></p></footer>
+<footer class="w"><p>Filin is a free project by Kre0L, made with help from Claude (Anthropic) and Antigravity (Google).</p><p>The parts picture was made with AI from the 3D model.</p><p><a class="end" href="index.html">Connect a finished owl</a></p></footer>
 <script>
 document.querySelectorAll('.lang a').forEach(a=>a.onclick=()=>{a.hash=location.hash;try{localStorage.setItem('lang',a.lang)}catch(e){}});   // the same place in the other language, and index.html remembers it
 </script>

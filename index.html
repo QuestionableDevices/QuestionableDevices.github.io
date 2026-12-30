@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Connect your owl</title>
-<meta name="claude:search" content="Help page for the filin owl wall lamp. Four steps with pictures to connect the lamp to the home Wi-Fi from a phone, answers when something does not work, and a link to the building guide. Dark page with golden owl pictures.">
-<meta name="description" content="Connect the filin owl lamp to your Wi-Fi in four steps. No app.">
+<meta name="claude:search" content="Help page for the Filin owl wall lamp. Four steps with pictures to connect the lamp to the home Wi-Fi from a phone, answers when something does not work, and a link to the building guide. Dark page with golden owl pictures.">
+<meta name="description" content="Connect the Filin owl lamp to your Wi-Fi in four steps. No app.">
 <meta name="theme-color" content="#0b0a0c">
 <meta property="og:image" content="https://questionabledevices.github.io/img/hero.jpg">
 <link rel="icon" href="img/icon.png">
@@ -22,14 +22,15 @@
 
 <ol class="steps">
 <li>
- <div><h2 data-t="s1h">Plug in the owl</h2><p data-t="s1p">Do not hang it up yet. You need the big code on its back.</p></div>
- <figure class="back"><img src="img/back_panel.png" data-alt="aBack" alt="Back of the owl. The big code in the middle is marked: Start here" width="330" height="741"><span class="ring"></span></figure>
+ <div><h2 data-t="s1h">Plug in the owl</h2><p data-t="s1p">Do not hang it up yet. You need the text on its back.</p></div>
+ <figure class="back"><img src="img/back_panel.png" data-alt="aBack" alt="Back of the owl. The Wi-Fi name, the password and the address are marked" width="610" height="1370"><span class="ring"></span></figure>
 </li>
 <li>
- <div><h2 data-t="s2h">Scan the big code</h2><p data-t="s2p">Use the camera of your phone and tap <b>Join</b>. The owl's page opens by itself.</p>
+ <div><h2 data-t="s2h">Join the Wi-Fi of the owl</h2><p data-t="s2p">Open the Wi-Fi settings of your phone and choose <b class="a">filin</b>. Password: <b class="a" id="pw">filinlight</b></p>
+ <button class="btn" id="copy" type="button" aria-live="polite" data-t="copy">Copy the password</button>
  <p class="hint" data-t="s2hint">Phone says "no internet"? That is right. Stay connected.</p>
- <p data-t="s2q">No page? Open it here:</p>
- <a class="btn" href="http://4.3.2.1" target="_blank" rel="noopener" data-t="s2b">Open 4.3.2.1</a></div>
+ <p data-t="s2q">The owl's page usually opens by itself. No page? Open it here:</p>
+ <a class="btn" href="http://4.3.2.1" target="_blank" rel="noopener" data-t="s2b">Open http://4.3.2.1</a></div>
  <figure class="phone"><img src="img/nets.jpg" data-alt="aNets" alt="The owl's page shows a list of Wi-Fi networks" width="585" height="1050"></figure>
 </li>
 <li>
@@ -49,13 +50,13 @@
 
 <h2 class="big" data-t="fh">Something does not work?</h2>
 <div class="faq">
-<details><summary data-t="q1">The owl's page does not open</summary><p data-t="a1">Stay on the Wi-Fi called <b class="a">filin</b>, even if the phone says it has no internet. Open <b class="a">4.3.2.1</b> in the browser. If the browser warns that the page is not secure, continue.</p></details>
-<details><summary data-t="q2">The big code does not scan</summary><p data-t="a2">Join by hand in the Wi-Fi settings of your phone. Name: <b class="a">filin</b>. Password: <b class="a" id="pw">filinlight</b></p><button class="btn" id="copy" type="button" aria-live="polite" data-t="copy">Copy the password</button></details>
+<details><summary data-t="q1">The owl's page does not open</summary><p data-t="a1">Stay on the Wi-Fi called <b class="a">filin</b>, even if the phone says it has no internet. Open <b class="a">http://4.3.2.1</b> in the browser. If the browser warns that the page is not secure, continue.</p></details>
+<details><summary data-t="q2">The phone does not join</summary><p data-t="a2">Use small letters and no space. Name: <b class="a">filin</b>. Password: <b class="a">filinlight</b>. Did you change the name or the password before? Press BOOT 8 times, as in "Start from zero" below: that brings the first ones back.</p></details>
 <details><summary data-t="q3">My home Wi-Fi is not in the list</summary><p data-t="a3">The owl only sees 2.4 GHz Wi-Fi. Many routers have a separate name for it. Moving the owl closer to the router can help too.</p></details>
 <details><summary data-t="q4">filin.local does not open</summary><p data-t="a4">Check that the phone is on your home Wi-Fi, not on a guest network, and turn off any VPN. Some older phones do not find the name. The owl's page shows a number address during setup: use that one.</p></details>
 <details><summary data-t="q5">I have a new router or a new password</summary><p data-t="a5">The owl turns its own Wi-Fi on again after about 2 minutes. Take it off the wall and start again at step 2.</p></details>
 <details><summary data-t="q6">The owl flickers or restarts</summary><p data-t="a6">The USB adapter is too weak. Use one with 5 V and 2 A or more. Or choose a lower limit in Settings, Power limit.</p></details>
-<details><summary data-t="q7">Start from zero</summary><p data-t="a7">Unplug the owl, take out the two screws of its back panel and take it off. Plug the USB cable into the panel alone and press the small BOOT button on the board 8 times quickly. It worked when the Wi-Fi <b class="a">filin</b> shows up on your phone. Your scenes stay.</p></details>
+<details><summary data-t="q7">Start from zero</summary><p data-t="a7">Take the owl off the wall and leave the USB cable in. Press the BOOT button 8 times quickly through its hole in the back panel, with a thin stick that is not metal. It worked when the Wi-Fi <b class="a">filin</b> shows up on your phone. Your scenes stay. The other hole, RESET, only restarts the owl. No holes in your back panel? Unplug the owl, take the panel off, plug the USB cable into the panel alone and press BOOT on the board.</p></details>
 <details><summary data-t="q8">I built the owl myself, and the Wi-Fi or the start is bad</summary><p data-t="a8">The building guide has a list for this: which pins must stay empty, and how to test the board alone.</p><a class="btn" href="guide.html#wi-fi-or-start-problems" data-guide="#wi-fi-or-start-problems" data-t="b8">Open the list</a></details>
 </div>
 
@@ -64,7 +65,7 @@
 
 <a class="next" href="guide.html" data-guide=""><img src="img/parts.jpg" alt="" width="1600" height="900"><span data-t="nx"><b>Build your own owl</b>Parts with prices, print files, wiring, step by step</span></a>
 </main>
-<footer class="w"><p data-t="f1">filin is a free project by Kre0L.</p><p data-t="f2">The owl pictures and the parts picture were made with AI from the 3D model. The back panel comes straight from the model. The phone pictures show the owl's page.</p><p><a class="end" href="https://github.com/QuestionableDevices/filin" data-t="gh">Everything is on GitHub</a></p></footer>
+<footer class="w"><p data-t="f1">Filin is a free project by Kre0L.</p><p data-t="f2">The owl pictures and the parts picture were made with AI from the 3D model. The back panel comes straight from the model. The phone pictures show the owl's page.</p><p><a class="end" href="https://github.com/QuestionableDevices/filin" data-t="gh">Everything is on GitHub</a></p></footer>
 <script src="lang.js"></script>
 <script>
 const copy=document.getElementById('copy');
