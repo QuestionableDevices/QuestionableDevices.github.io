@@ -39,6 +39,7 @@ label.lang{align-items:center;gap:0;padding:0 4px 0 12px;cursor:pointer}.lang sv
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 14px}
 .two figure{background:var(--card);border-radius:14px;overflow:hidden}.two figcaption{padding:10px 14px 13px;color:var(--soft);font-size:16px;line-height:1.35}.two b{display:block;color:var(--ink)}
 .plain p{background:var(--card);border-radius:14px;padding:12px 14px;margin:0;font-size:16px;line-height:1.4}
+.two .a{display:inline}@media(max-width:560px){.ways{grid-template-columns:1fr}}
 .big{margin:56px 0 14px}
 .faq details{border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}
 summary{list-style:none;cursor:pointer;min-height:58px;padding:14px 40px 14px 0;font-weight:650;position:relative}
